@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart Supermarket</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>FreshMart Supermarket</h1>
+        <p>Your Daily Needs, Our Priority</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to FreshMart Supermarket</h2>
+        <p>We provide quality products at affordable prices.</p>
+        <button onclick="showMessage()">Shop Now</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            FreshMart Supermarket is committed to providing
+            fresh food, household goods and other essential
+            products at affordable prices.
+        </p>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+     <p id="cart-status">Items in cart: 0</p>
+        <div class="product-container">
+
+            <div class="product">
+                <h3>Milk</h3>
+                <p>Price: Ksh 70</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <h3>Bread</h3>
+                <p>Price: Ksh 65</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <h3>Rice</h3>
+                <p>Price: Ksh 180</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <h3>Sugar</h3>
+                <p>Price: Ksh 160</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: freshmart@gmail.com</p>
+        <p>Phone: 0700000000</p>
+        <p>Location: Nakuru, Kenya</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 FreshMart Supermarket. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Link JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
